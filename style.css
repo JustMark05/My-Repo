@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  position: center;
+}
+
+header, footer {
+  background: #d7edf3ff;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 5px;
+}
+
+section, aside {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  background: #f9f9f9;
+}
+
+table {
+  border-collapse: collapse;
+  width: 80%;
+
+}
+
+th, td {
+  border: 1px solid #000;
+  padding: 5px;
+}
+#text{
+    width: 80;
+  margin: 10px 0;
+  text-align: justify;
+border: 4px solid #909289ff; 
+}
+#text h2 {
+color: blue;
+text-align: left;
+}
+#lists{
+    width: 80;
+  margin: 10px 0;
+  text-align: justify;
+border: 4px solid #909289ff; 
+}
+#lists h2 {
+color: blue;
+text-align: left;
+}
+#table{
+    width: 80;
+  margin: 10px 0;
+  border: 4px solid #909289ff; 
+}
+#table h2 {
+color: blue;
+text-align: left;
+}
+#media {
+  width: 80;
+  margin: 10px 0;
+  text-align: center;
+border: 4px solid #909289ff; 
+}
+#media h2 {
+color: blue;
+text-align: left;
+}
+#form {
+  width: 80;
+  margin: 10px 0;
+  border: 4px solid #909289ff; 
+}
+#form h2 {
+color: blue;
+text-align: left;
+}
+#media img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  float: center;
+}
+#media video {
+  width: 100%;
+  max-width: 600px; 
+  height: auto;
+}
+#media audio {
+  background-color: gray;
+  
+}
+#aside{
+    width: 80;
+  margin: 10px 0;
+  text-align: justify;
+border: 4px solid #909289ff; 
+}
+#aside h2 {
+color: blue;
+text-align: left;
+}
